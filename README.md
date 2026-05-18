@@ -1,8 +1,8 @@
 # Amplitude Modulation Circuit Board
 
-**One sentence description.** 
+**One sentence description:** 
 learning Board for AM communication systems Lab.
-Designed in KiCad. 2-layer board, 50x50mm.
+Designed in KiCad. 2-layer board, less then 50x50mm.
 
 ## Files
 - `PCB_own_project.kicad_pcb` - PCB layout file.
@@ -14,7 +14,6 @@ Designed in KiCad. 2-layer board, 50x50mm.
 - ✅ Simulation done
 - ✅ Schematic done
 - ✅ PCB routed
-- ✅ Waiting for first prototype
 - ✅ Testing done
 
 **Author:** Anish Rao
